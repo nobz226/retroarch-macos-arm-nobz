@@ -59,7 +59,7 @@ patch=1,EE,0015F784,word,10000046
 
 [45 FPS]
 author=nobz226 / Claude
-description=Caps the game at 45 fps (frames held for 1, 1, 2 vsyncs) at normal game speed, using the 60 FPS timer fix. Don't enable together with 60 FPS. Uses EE Cycle Rate 180%.
+description=Caps the game at 45 fps (frames held for 1, 1, 2 vsyncs) at normal game speed, using the 60 FPS timer fix. Don't enable together with 60 FPS. Uses EE Cycle Rate 130%.
 // Same timer fix as [60 FPS]: a tick is one vsync and the game steps by the time that passed.
 patch=1,EE,001BFEA0,word,00000000
 patch=1,EE,001BFEB4,word,00052802
