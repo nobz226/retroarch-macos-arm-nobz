@@ -1,6 +1,6 @@
 # RetroArch – MacOS-ARM-Nobz Edition
 
-A ready-to-play RetroArch setup for Apple Silicon Macs (M1/M2/M3/M4): 145 games across 10 systems, with every core, setting, shader, overlay, controller layout, box art and playlist already in place. You bring your own games and BIOS files.
+A ready-to-play RetroArch setup for Apple Silicon Macs (M1/M2/M3/M4): 157 games across 10 systems, with every core, setting, shader, overlay, controller layout, box art and playlist already in place. You bring your own games and BIOS files.
 
 > **BIOS files and saves are not included.** Some systems need BIOS files from your own consoles; [section 5](#5-bios-files) lists each one and exactly where it goes.
 
@@ -144,7 +144,7 @@ Core: **Sony - PlayStation 2 (PCEE2)** · Folder: `roms/PS2/`
 | Zone of the Enders - The 2nd Runner - Special Edition | `Zone of the Enders - The 2nd Runner - Special Edition.iso` |
 | Zone of the Enders - Z.O.E | `Zone of the Enders - Z.O.E.iso` |
 
-### PlayStation — 16 games
+### PlayStation — 28 games
 
 Core: **Sony - PlayStation (SwanStation)** · Folder: `roms/PSX/`
 
@@ -156,12 +156,24 @@ Core: **Sony - PlayStation (SwanStation)** · Folder: `roms/PSX/`
 | Biohazard 3 - Last Escape | `Biohazard 3 - Last Escape.chd` |
 | Castlevania - Symphony of the Night | `Castlevania - Symphony of the Night.chd` |
 | Crash Bandicoot | `Crash Bandicoot.chd` |
+| Crash Bandicoot - Warped | `Crash Bandicoot - Warped.chd` |
+| Crash Bandicoot 2 - Cortex Strikes Back | `Crash Bandicoot 2 - Cortex Strikes Back.chd` |
 | CTR - Crash Team Racing | `CTR - Crash Team Racing.chd` |
+| Dino Crisis | `Dino Crisis.chd` |
+| Dino Crisis 2 | `Dino Crisis 2.chd` |
+| Driver - You Are the Wheelman | `Driver - You Are the Wheelman.chd` |
 | Gran Turismo 2 | `Gran Turismo 2/Gran Turismo 2.m3u` |
 | Legacy of Kain - Soul Reaver | `Legacy of Kain - Soul Reaver.chd` |
+| Medal of Honor | `Medal of Honor.chd` |
+| Medal of Honor - Underground | `Medal of Honor - Underground.chd` |
+| MediEvil | `MediEvil.chd` |
+| MediEvil II | `MediEvil II.chd` |
 | Metal Gear Solid - Integral | `Metal Gear Solid - Integral/Metal Gear Solid - Integral.m3u` |
+| PaRappa the Rapper | `PaRappa the Rapper.chd` |
 | R4 - Ridge Racer Type 4 | `R4 - Ridge Racer Type 4.chd` |
 | Spider-Man | `Spider-Man.chd` |
+| Spyro - Year of the Dragon | `Spyro - Year of the Dragon.chd` |
+| Spyro 2 - Riptos Rage | `Spyro 2 - Riptos Rage.chd` |
 | Spyro The Dragon | `Spyro The Dragon.chd` |
 | Tekken 3 | `Tekken 3.chd` |
 | Tony Hawk's Pro Skater 2 | `Tony Hawk's Pro Skater 2.chd` |
