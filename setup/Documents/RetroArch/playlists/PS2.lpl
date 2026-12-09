@@ -470,16 +470,16 @@
     {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Zone of the Enders - The 2nd Runner - Special Edition.iso",
       "label": "Zone of the Enders - The 2nd Runner - Special Edition",
-      "core_path": "DETECT",
-      "core_name": "DETECT",
+      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
+      "core_name": "Sony - PlayStation 2 (PCEE2)",
       "crc32": "00000000|crc",
       "db_name": "PS2.lpl"
     },
     {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Zone of the Enders - Z.O.E.iso",
       "label": "Zone of the Enders - Z.O.E",
-      "core_path": "DETECT",
-      "core_name": "DETECT",
+      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
+      "core_name": "Sony - PlayStation 2 (PCEE2)",
       "crc32": "00000000|crc",
       "db_name": "PS2.lpl"
     }

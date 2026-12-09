@@ -56,3 +56,52 @@ author=nobz226 / Claude
 description=Turns off the game's motion blur, which blends 10-50% of the previous frame over every new one and smears turning and animations. Works at 30 and 60 fps.
 // Frame blend 0x0015F768 already skips itself when the strength is 0: bc1t -> b (always skip)
 patch=1,EE,0015F784,word,10000046
+
+[45 FPS]
+author=nobz226 / Claude
+description=Caps the game at 45 fps (frames held for 1, 1, 2 vsyncs) at normal game speed, using the 60 FPS timer fix. Don't enable together with 60 FPS. Uses EE Cycle Rate 180%.
+// Same timer fix as [60 FPS]: a tick is one vsync and the game steps by the time that passed.
+patch=1,EE,001BFEA0,word,00000000
+patch=1,EE,001BFEB4,word,00052802
+patch=1,EE,001BFEB8,word,00031802
+patch=1,EE,001BFF3C,word,00021002
+patch=1,EE,001BFEF8,word,00021002
+// Stick look acceleration (per frame): pi/180 -> pi/270 for 45 frames per second.
+patch=1,EE,0023E8F8,word,3C013C3E
+patch=1,EE,0023E8FC,word,3421A2F1
+// Camera lag 10 x (c - dt) per frame: c = 0.09896, so three frames of 1, 1, 2 vsyncs decay as
+// much as two original 30 fps frames (0.666^2).
+patch=1,EE,0021C6F0,word,3C013DCA
+patch=1,EE,0021C6F4,word,3421AAA0
+// Pacing routine at 0x000FF000 (unused, below the ELF). Phase byte 0x000FF0F0 cycles 0,1,2;
+// n = 1,1,2. target = last tick + n; if not reached yet, idle in a 2-instruction poll of the
+// vsync counter (skipped cheaply by the core's wait-loop detection), then rejoin the limiter.
+//   lui v0,0x10 / lbu at,-0xF10(v0) / sltiu a0,at,2 / addiu at,at,1 / bnez a0,+2 / nop /
+//   move at,zero / sb at,-0xF10(v0) / li at,2 / subu at,at,a0 / lui v0,0x56 / lw v1,0x18(a1) /
+//   addu v1,v1,at / lw a0,-0x5920(v0) / subu at,v1,a0 / blez at,done / nop /
+//   L: lw a0,-0x5920(v0) / bne a0,v1,L / nop / done: j 0x001BFF38 / lw v0,-0x5920(v0)
+patch=1,EE,000FF000,word,3C020010
+patch=1,EE,000FF004,word,9041F0F0
+patch=1,EE,000FF008,word,2C240002
+patch=1,EE,000FF00C,word,24210001
+patch=1,EE,000FF010,word,14800002
+patch=1,EE,000FF014,word,00000000
+patch=1,EE,000FF018,word,00000821
+patch=1,EE,000FF01C,word,A041F0F0
+patch=1,EE,000FF020,word,24010002
+patch=1,EE,000FF024,word,00240823
+patch=1,EE,000FF028,word,3C020056
+patch=1,EE,000FF02C,word,8CA30018
+patch=1,EE,000FF030,word,00611821
+patch=1,EE,000FF034,word,8C44A6E0
+patch=1,EE,000FF038,word,00640823
+patch=1,EE,000FF03C,word,18200004
+patch=1,EE,000FF040,word,00000000
+patch=1,EE,000FF044,word,8C44A6E0
+patch=1,EE,000FF048,word,1483FFFE
+patch=1,EE,000FF04C,word,00000000
+patch=1,EE,000FF050,word,0806FFCE
+patch=1,EE,000FF054,word,8C42A6E0
+// Hook: the limiter loop's lui v0,0x56 jumps to the routine; its lw (now the delay slot) -> nop
+patch=1,EE,001BFF30,word,0803FC00
+patch=1,EE,001BFF34,word,00000000
