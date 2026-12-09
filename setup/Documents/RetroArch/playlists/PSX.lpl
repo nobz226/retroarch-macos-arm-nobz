@@ -116,8 +116,24 @@
       "db_name": "PSX.lpl"
     },
     {
+      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Gran Turismo.chd",
+      "label": "Gran Turismo",
+      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
+      "core_name": "Sony - PlayStation (SwanStation)",
+      "crc32": "00000000|crc",
+      "db_name": "PSX.lpl"
+    },
+    {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Gran Turismo 2/Gran Turismo 2.m3u",
       "label": "Gran Turismo 2",
+      "core_path": "DETECT",
+      "core_name": "DETECT",
+      "crc32": "00000000|crc",
+      "db_name": "PSX.lpl"
+    },
+    {
+      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Heart of Darkness/Heart of Darkness.m3u",
+      "label": "Heart of Darkness",
       "core_path": "DETECT",
       "core_name": "DETECT",
       "crc32": "00000000|crc",
@@ -220,6 +236,30 @@
       "db_name": "PSX.lpl"
     },
     {
+      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Syphon Filter.chd",
+      "label": "Syphon Filter",
+      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
+      "core_name": "Sony - PlayStation (SwanStation)",
+      "crc32": "00000000|crc",
+      "db_name": "PSX.lpl"
+    },
+    {
+      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Syphon Filter 2/Syphon Filter 2.m3u",
+      "label": "Syphon Filter 2",
+      "core_path": "DETECT",
+      "core_name": "DETECT",
+      "crc32": "00000000|crc",
+      "db_name": "PSX.lpl"
+    },
+    {
+      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Syphon Filter 3.chd",
+      "label": "Syphon Filter 3",
+      "core_path": "DETECT",
+      "core_name": "DETECT",
+      "crc32": "00000000|crc",
+      "db_name": "PSX.lpl"
+    },
+    {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Tekken 3.chd",
       "label": "Tekken 3",
       "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
@@ -228,10 +268,34 @@
       "db_name": "PSX.lpl"
     },
     {
+      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Tenchu - Stealth Assassins.chd",
+      "label": "Tenchu - Stealth Assassins",
+      "core_path": "DETECT",
+      "core_name": "DETECT",
+      "crc32": "00000000|crc",
+      "db_name": "PSX.lpl"
+    },
+    {
+      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Tenchu 2 - Birth of the Stealth Assassins.chd",
+      "label": "Tenchu 2 - Birth of the Stealth Assassins",
+      "core_path": "DETECT",
+      "core_name": "DETECT",
+      "crc32": "00000000|crc",
+      "db_name": "PSX.lpl"
+    },
+    {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Tony Hawk's Pro Skater 2.chd",
       "label": "Tony Hawk's Pro Skater 2",
       "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
       "core_name": "Sony - PlayStation (SwanStation)",
+      "crc32": "00000000|crc",
+      "db_name": "PSX.lpl"
+    },
+    {
+      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Vagrant Story.chd",
+      "label": "Vagrant Story",
+      "core_path": "DETECT",
+      "core_name": "DETECT",
       "crc32": "00000000|crc",
       "db_name": "PSX.lpl"
     },
