@@ -48,7 +48,7 @@ A ready-to-play RetroArch setup for Apple Silicon Macs (M1/M2/M3/M4): 52 games a
 | GameCube and Wii | Dolphin (custom build, from `nobz226/dolphin`) |
 | PlayStation | SwanStation |
 | Super Nintendo | bsnes |
-| Dreamcast | Flycast (custom build, from `nobz226/flycast`) |
+| Dreamcast | Flycast (custom build) |
 | Capcom arcade and Neo Geo | FinalBurn Neo |
 
 The RetroArch app itself is a custom build from `nobz226/RetroArch`. On top of standard RetroArch it adds:
