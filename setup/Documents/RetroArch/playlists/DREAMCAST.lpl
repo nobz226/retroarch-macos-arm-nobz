@@ -44,14 +44,6 @@
       "db_name": "DREAMCAST.lpl"
     },
     {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/DREAMCAST/Grand Theft Auto 2.chd",
-      "label": "Grand Theft Auto 2",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/flycast_libretro.dylib",
-      "core_name": "Sega - Dreamcast/Naomi (Flycast)",
-      "crc32": "00000000|crc",
-      "db_name": "DREAMCAST.lpl"
-    },
-    {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/DREAMCAST/Jet Grind Radio.chd",
       "label": "Jet Grind Radio",
       "core_path": "@HOME@/Library/Application Support/RetroArch/cores/flycast_libretro.dylib",
@@ -102,14 +94,6 @@
     {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/DREAMCAST/SoulCalibur.chd",
       "label": "SoulCalibur",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/flycast_libretro.dylib",
-      "core_name": "Sega - Dreamcast/Naomi (Flycast)",
-      "crc32": "00000000|crc",
-      "db_name": "DREAMCAST.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/DREAMCAST/Star Wars - Episode I - Racer.chd",
-      "label": "Star Wars - Episode I - Racer",
       "core_path": "@HOME@/Library/Application Support/RetroArch/cores/flycast_libretro.dylib",
       "core_name": "Sega - Dreamcast/Naomi (Flycast)",
       "crc32": "00000000|crc",

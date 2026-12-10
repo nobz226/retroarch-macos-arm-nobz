@@ -1,6 +1,6 @@
 # RetroArch – MacOS-ARM-Nobz Edition
 
-A ready-to-play RetroArch setup for Apple Silicon Macs (M1/M2/M3/M4): 185 games across 10 systems, with every core, setting, shader, overlay, controller layout, box art and playlist already in place. You bring your own games and BIOS files.
+A ready-to-play RetroArch setup for Apple Silicon Macs (M1/M2/M3/M4): 133 games across 10 systems, with every core, setting, shader, overlay, controller layout, box art and playlist already in place. You bring your own games and BIOS files.
 
 > **BIOS files and saves are not included.** Some systems need BIOS files from your own consoles; [section 5](#5-bios-files) lists each one and exactly where it goes.
 
@@ -79,7 +79,7 @@ The PCEE2 build (PS2) adds the **Metal** renderer used by most PS2 games, and sm
 
 ## 2. Games
 
-### PlayStation 2 — 60 games
+### PlayStation 2 — 46 games
 
 Core: **Sony - PlayStation 2 (PCEE2)** · Folder: `roms/PS2/`
 
@@ -87,7 +87,6 @@ Core: **Sony - PlayStation 2 (PCEE2)** · Folder: `roms/PS2/`
 |---|---|
 | Ace Combat 04 - Shattered Skies | `Ace Combat 04 - Shattered Skies.iso` |
 | Ace Combat 5 - The Unsung War | `Ace Combat 5 - The Unsung War.iso` |
-| Black | `Black.iso` |
 | Bully | `Bully.iso` |
 | Burnout - Revenge | `Burnout - Revenge.iso` |
 | Burnout 3 - Takedown | `Burnout 3 - Takedown.iso` |
@@ -102,28 +101,20 @@ Core: **Sony - PlayStation 2 (PCEE2)** · Folder: `roms/PS2/`
 | Grand Theft Auto - San Andreas | `Grand Theft Auto - San Andreas.iso` |
 | Grand Theft Auto - Vice City | `Grand Theft Auto - Vice City.iso` |
 | Grand Theft Auto III | `Grand Theft Auto III.iso` |
-| Guilty Gear XX Reload - The Midnight Carnival | `Guilty Gear XX Reload - The Midnight Carnival.iso` |
 | Jak 3 | `Jak 3.iso` |
 | Jak and Daxter - The Precursor Legacy | `Jak and Daxter - The Precursor Legacy.iso` |
 | Jak II | `Jak II.iso` |
-| Killzone | `Killzone.iso` |
 | Kingdom Hearts - Final Mix | `Kingdom Hearts - Final Mix.iso` |
 | Kingdom Hearts II - Final Mix+ | `Kingdom Hearts II - Final Mix+.chd` |
-| Lara Croft Tomb Raider - Anniversary | `Lara Croft Tomb Raider - Anniversary.iso` |
-| Lara Croft Tomb Raider - Legend | `Lara Croft Tomb Raider - Legend.iso` |
-| Legacy of Kain - Defiance | `Legacy of Kain - Defiance.iso` |
-| Legacy of Kain - Soul Reaver 2 | `Legacy of Kain - Soul Reaver 2.iso` |
 | Medal of Honor - Frontline | `Medal of Honor - Frontline.iso` |
 | Metal Gear Solid 2 - Substance | `Metal Gear Solid 2 - Substance.iso` |
 | Metal Gear Solid 3 - Subsistence | `Metal Gear Solid 3 - Subsistence.m3u` |
 | Midnight Club 3 - DUB Edition Remix | `Midnight Club 3 - DUB Edition Remix.iso` |
-| Need for Speed - Most Wanted - Black Edition | `Need for Speed - Most Wanted - Black Edition.iso` |
 | Onimusha - Dawn of Dreams | `Onimusha - Dawn of Dreams.m3u` |
 | Ookami | `Ookami.iso` |
 | Ratchet and Clank | `Ratchet and Clank.iso` |
 | Ratchet and Clank - Going Commando | `Ratchet and Clank - Going Commando.iso` |
 | Ratchet and Clank - Up Your Arsenal | `Ratchet and Clank - Up Your Arsenal.iso` |
-| Ridge Racer V | `Ridge Racer V.chd` |
 | Shadow of the Colossus | `Shadow of the Colossus.iso` |
 | Silent Hill 2 - Director's Cut | `Silent Hill 2 - Director's Cut.iso` |
 | Silent Hill 3 | `Silent Hill 3.iso` |
@@ -132,13 +123,8 @@ Core: **Sony - PlayStation 2 (PCEE2)** · Folder: `roms/PS2/`
 | Sly Cooper and The Thievius Racoonus | `Sly Cooper and The Thievius Racoonus.iso` |
 | SSX - On Tour | `SSX - On Tour.iso` |
 | SSX 3 | `SSX 3.iso` |
-| Star Wars - Battlefront II | `Star Wars - Battlefront II.iso` |
-| Star Wars - The Force Unleashed | `Star Wars - The Force Unleashed.iso` |
 | Tekken 5 | `Tekken 5.iso` |
-| Tekken Tag Tournament | `Tekken Tag Tournament.chd` |
 | Tenchu 3 | `Tenchu 3.iso` |
-| The Lord of the Rings - The Return of the King | `The Lord of the Rings - The Return of the King.iso` |
-| The Lord of the Rings - The Two Towers | `Lord of the Rings, The - The Two Towers.iso` |
 | The Warriors | `The Warriors.iso` |
 | Tony Hawk's Pro Skater 3 | `Tony Hawk's Pro Skater 3.iso` |
 | Tony Hawk's Underground | `Tony Hawk's Underground.iso` |
@@ -146,7 +132,7 @@ Core: **Sony - PlayStation 2 (PCEE2)** · Folder: `roms/PS2/`
 | Zone of the Enders - The 2nd Runner - Special Edition | `Zone of the Enders - The 2nd Runner - Special Edition.iso` |
 | Zone of the Enders - Z.O.E | `Zone of the Enders - Z.O.E.iso` |
 
-### PlayStation — 37 games
+### PlayStation — 13 games
 
 Core: **Sony - PlayStation (SwanStation)** · Folder: `roms/PSX/`
 
@@ -158,46 +144,20 @@ Core: **Sony - PlayStation (SwanStation)** · Folder: `roms/PSX/`
 | Biohazard 3 - Last Escape | `Biohazard 3 - Last Escape.chd` |
 | Castlevania - Symphony of the Night | `Castlevania - Symphony of the Night.chd` |
 | Crash Bandicoot | `Crash Bandicoot.chd` |
-| Crash Bandicoot - Warped | `Crash Bandicoot - Warped.chd` |
-| Crash Bandicoot 2 - Cortex Strikes Back | `Crash Bandicoot 2 - Cortex Strikes Back.chd` |
-| CTR - Crash Team Racing | `CTR - Crash Team Racing.chd` |
-| Dino Crisis | `Dino Crisis.chd` |
-| Dino Crisis 2 | `Dino Crisis 2.chd` |
-| Driver - You Are the Wheelman | `Driver - You Are the Wheelman.chd` |
-| Gran Turismo | `Gran Turismo.chd` |
-| Gran Turismo 2 | `Gran Turismo 2/Gran Turismo 2.m3u` |
-| Heart of Darkness | `Heart of Darkness/Heart of Darkness.m3u` |
-| Legacy of Kain - Soul Reaver | `Legacy of Kain - Soul Reaver.chd` |
-| Medal of Honor | `Medal of Honor.chd` |
-| Medal of Honor - Underground | `Medal of Honor - Underground.chd` |
-| MediEvil | `MediEvil.chd` |
-| MediEvil II | `MediEvil II.chd` |
 | Metal Gear Solid - Integral | `Metal Gear Solid - Integral/Metal Gear Solid - Integral.m3u` |
-| PaRappa the Rapper | `PaRappa the Rapper.chd` |
 | R4 - Ridge Racer Type 4 | `R4 - Ridge Racer Type 4.chd` |
 | Rayman | `Rayman.chd` |
 | Spider-Man | `Spider-Man.chd` |
-| Spyro - Year of the Dragon | `Spyro - Year of the Dragon.chd` |
-| Spyro 2 - Riptos Rage | `Spyro 2 - Riptos Rage.chd` |
 | Spyro The Dragon | `Spyro The Dragon.chd` |
-| Syphon Filter | `Syphon Filter.chd` |
-| Syphon Filter 2 | `Syphon Filter 2/Syphon Filter 2.m3u` |
-| Syphon Filter 3 | `Syphon Filter 3.chd` |
 | Tekken 3 | `Tekken 3.chd` |
-| Tenchu - Stealth Assassins | `Tenchu - Stealth Assassins.chd` |
-| Tenchu 2 - Birth of the Stealth Assassins | `Tenchu 2 - Birth of the Stealth Assassins.chd` |
-| Tony Hawk's Pro Skater 2 | `Tony Hawk's Pro Skater 2.chd` |
-| Vagrant Story | `Vagrant Story.chd` |
 | WipEout 3 - Special Edition | `WipEout 3 - Special Edition.chd` |
 
-### GameCube — 20 games
+### GameCube — 18 games
 
 Core: **Nintendo - GameCube / Wii (Dolphin)** · Folder: `roms/GAMECUBE/`
 
 | Game | File |
 |---|---|
-| 007 - Everything or Nothing | `007 - Everything or Nothing.rvz` |
-| 007 - Nightfire | `007 - Nightfire.rvz` |
 | Beyond Good & Evil | `Beyond Good & Evil.rvz` |
 | Biohazard | `Biohazard/Biohazard.m3u` |
 | Biohazard 4 | `Biohazard 4/Biohazard 4.m3u` |
@@ -236,34 +196,24 @@ Core: **Nintendo - GameCube / Wii (Dolphin)** · Folder: `roms/Wii/`
 | The Legend of Zelda - Skyward Sword | `The Legend of Zelda - Skyward Sword.rvz` |
 | Xenoblade Chronicles | `Xenoblade Chronicles.rvz` |
 
-### Nintendo 64 — 8 games
+### Nintendo 64 — 5 games
 
 Core: **Nintendo - Nintendo 64 (ParaLLEl N64)** · Folder: `roms/N64/`
 
 | Game | File |
 |---|---|
-| 007 - Golden Eye | `007 - Golden Eye.z64` |
 | Conker's Bad Fur Day | `Conker's Bad Fur Day.z64` |
 | Perfect Dark | `Perfect Dark.z64` |
-| Star Fox 64 | `Star Fox 64.z64` |
-| Star Wars - Rogue Squadron | `Star Wars - Rogue Squadron.z64` |
 | Super Mario 64 | `Super Mario 64.z64` |
 | The Legend of Zelda - Majora's Mask | `The Legend of Zelda - Majora's Mask.z64` |
 | The Legend of Zelda - Ocarina of Time | `The Legend of Zelda - Ocarina of Time.z64` |
 
-### Super Nintendo — 13 games
+### Super Nintendo — 6 games
 
 Core: **Nintendo - SNES / SFC (bsnes)** · Folder: `roms/SNES/`
 
 | Game | File |
 |---|---|
-| Chrono Trigger | `Chrono Trigger.sfc` |
-| Donkey Kong Country | `Donkey Kong Country.sfc` |
-| Donkey Kong Country 2 - Diddy's Kong Quest | `Donkey Kong Country 2 - Diddy's Kong Quest.sfc` |
-| Donkey Kong Country 3 - Dixie Kong's Double Trouble! | `Donkey Kong Country 3 - Dixie Kong's Double Trouble!.sfc` |
-| EarthBound | `EarthBound.sfc` |
-| Kirby - Super Star | `Kirby - Super Star.sfc` |
-| Kirby's Dream Land 3 - Special Edition | `Kirby's Dream Land 3 - Special Edition.sfc` |
 | Super Mario All-Stars | `Super Mario All-Stars.sfc` |
 | Super Mario World | `Super Mario World.sfc` |
 | Super Mario World 2 - Yoshi's Island | `Super Mario World 2 - Yoshi's Island.sfc` |
@@ -271,7 +221,7 @@ Core: **Nintendo - SNES / SFC (bsnes)** · Folder: `roms/SNES/`
 | Teenage Mutant Ninja Turtles - Turtles in Time | `Teenage Mutant Ninja Turtles - Turtles in Time.sfc` |
 | The Legend of Zelda - A Link to the Past | `The Legend of Zelda - A Link to the Past.sfc` |
 
-### Dreamcast — 12 games
+### Dreamcast — 10 games
 
 Core: **Sega - Dreamcast/Naomi (Flycast)** · Folder: `roms/DREAMCAST/`
 
@@ -280,7 +230,6 @@ Core: **Sega - Dreamcast/Naomi (Flycast)** · Folder: `roms/DREAMCAST/`
 | Capcom vs. SNK - Millennium Fight 2000 Pro | `Capcom vs. SNK - Millennium Fight 2000 Pro.chd` |
 | Capcom vs. SNK 2 - Millionaire Fighting 2001 | `Capcom vs. SNK 2 - Millionaire Fighting 2001.chd` |
 | Crazy Taxi | `Crazy Taxi.chd` |
-| Grand Theft Auto 2 | `Grand Theft Auto 2.chd` |
 | Jet Grind Radio | `Jet Grind Radio.chd` |
 | Marvel vs. Capcom 2 - New Age of Heroes | `Marvel vs. Capcom 2 - New Age of Heroes.chd` |
 | Power Stone 2 | `Power Stone 2.chd` |
@@ -288,7 +237,6 @@ Core: **Sega - Dreamcast/Naomi (Flycast)** · Folder: `roms/DREAMCAST/`
 | Sonic Adventure | `Sonic Adventure.chd` |
 | Sonic Adventure 2 | `Sonic Adventure 2.chd` |
 | SoulCalibur | `SoulCalibur.chd` |
-| Star Wars - Episode I - Racer | `Star Wars - Episode I - Racer.chd` |
 
 ### Sega Genesis / Mega Drive — 5 games
 

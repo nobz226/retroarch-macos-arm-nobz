@@ -68,130 +68,10 @@
       "db_name": "PSX.lpl"
     },
     {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Crash Bandicoot - Warped.chd",
-      "label": "Crash Bandicoot - Warped",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
-      "core_name": "Sony - PlayStation (SwanStation)",
-      "crc32": "00000000|crc",
-      "db_name": "PSX.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Crash Bandicoot 2 - Cortex Strikes Back.chd",
-      "label": "Crash Bandicoot 2 - Cortex Strikes Back",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
-      "core_name": "Sony - PlayStation (SwanStation)",
-      "crc32": "00000000|crc",
-      "db_name": "PSX.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/CTR - Crash Team Racing.chd",
-      "label": "CTR - Crash Team Racing",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
-      "core_name": "Sony - PlayStation (SwanStation)",
-      "crc32": "00000000|crc",
-      "db_name": "PSX.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Dino Crisis.chd",
-      "label": "Dino Crisis",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
-      "core_name": "Sony - PlayStation (SwanStation)",
-      "crc32": "00000000|crc",
-      "db_name": "PSX.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Dino Crisis 2.chd",
-      "label": "Dino Crisis 2",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
-      "core_name": "Sony - PlayStation (SwanStation)",
-      "crc32": "00000000|crc",
-      "db_name": "PSX.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Driver - You Are the Wheelman.chd",
-      "label": "Driver - You Are the Wheelman",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
-      "core_name": "Sony - PlayStation (SwanStation)",
-      "crc32": "00000000|crc",
-      "db_name": "PSX.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Gran Turismo.chd",
-      "label": "Gran Turismo",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
-      "core_name": "Sony - PlayStation (SwanStation)",
-      "crc32": "00000000|crc",
-      "db_name": "PSX.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Gran Turismo 2/Gran Turismo 2.m3u",
-      "label": "Gran Turismo 2",
-      "core_path": "DETECT",
-      "core_name": "DETECT",
-      "crc32": "00000000|crc",
-      "db_name": "PSX.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Heart of Darkness/Heart of Darkness.m3u",
-      "label": "Heart of Darkness",
-      "core_path": "DETECT",
-      "core_name": "DETECT",
-      "crc32": "00000000|crc",
-      "db_name": "PSX.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Legacy of Kain - Soul Reaver.chd",
-      "label": "Legacy of Kain - Soul Reaver",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
-      "core_name": "Sony - PlayStation (SwanStation)",
-      "crc32": "00000000|crc",
-      "db_name": "PSX.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Medal of Honor.chd",
-      "label": "Medal of Honor",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
-      "core_name": "Sony - PlayStation (SwanStation)",
-      "crc32": "00000000|crc",
-      "db_name": "PSX.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Medal of Honor - Underground.chd",
-      "label": "Medal of Honor - Underground",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
-      "core_name": "Sony - PlayStation (SwanStation)",
-      "crc32": "00000000|crc",
-      "db_name": "PSX.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/MediEvil.chd",
-      "label": "MediEvil",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
-      "core_name": "Sony - PlayStation (SwanStation)",
-      "crc32": "DETECT",
-      "db_name": "PSX.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/MediEvil II.chd",
-      "label": "MediEvil II",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
-      "core_name": "Sony - PlayStation (SwanStation)",
-      "crc32": "DETECT",
-      "db_name": "PSX.lpl"
-    },
-    {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Metal Gear Solid - Integral/Metal Gear Solid - Integral.m3u",
       "label": "Metal Gear Solid - Integral",
       "core_path": "DETECT",
       "core_name": "DETECT",
-      "crc32": "00000000|crc",
-      "db_name": "PSX.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/PaRappa the Rapper.chd",
-      "label": "PaRappa the Rapper",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
-      "core_name": "Sony - PlayStation (SwanStation)",
       "crc32": "00000000|crc",
       "db_name": "PSX.lpl"
     },
@@ -204,7 +84,7 @@
       "db_name": "PSX.lpl"
     },
     {
-      "path": "/Volumes/ExtHDD2/Games/RetroArch/roms/PSX/Rayman.chd",
+      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Rayman.chd",
       "label": "Rayman",
       "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
       "core_name": "Sony - PlayStation (SwanStation)",
@@ -220,22 +100,6 @@
       "db_name": "PSX.lpl"
     },
     {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Spyro - Year of the Dragon.chd",
-      "label": "Spyro - Year of the Dragon",
-      "core_path": "DETECT",
-      "core_name": "DETECT",
-      "crc32": "00000000|crc",
-      "db_name": "PSX.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Spyro 2 - Riptos Rage.chd",
-      "label": "Spyro 2 - Riptos Rage",
-      "core_path": "DETECT",
-      "core_name": "DETECT",
-      "crc32": "00000000|crc",
-      "db_name": "PSX.lpl"
-    },
-    {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Spyro The Dragon.chd",
       "label": "Spyro The Dragon",
       "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
@@ -244,66 +108,10 @@
       "db_name": "PSX.lpl"
     },
     {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Syphon Filter.chd",
-      "label": "Syphon Filter",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
-      "core_name": "Sony - PlayStation (SwanStation)",
-      "crc32": "00000000|crc",
-      "db_name": "PSX.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Syphon Filter 2/Syphon Filter 2.m3u",
-      "label": "Syphon Filter 2",
-      "core_path": "DETECT",
-      "core_name": "DETECT",
-      "crc32": "00000000|crc",
-      "db_name": "PSX.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Syphon Filter 3.chd",
-      "label": "Syphon Filter 3",
-      "core_path": "DETECT",
-      "core_name": "DETECT",
-      "crc32": "00000000|crc",
-      "db_name": "PSX.lpl"
-    },
-    {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Tekken 3.chd",
       "label": "Tekken 3",
       "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
       "core_name": "Sony - PlayStation (SwanStation)",
-      "crc32": "00000000|crc",
-      "db_name": "PSX.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Tenchu - Stealth Assassins.chd",
-      "label": "Tenchu - Stealth Assassins",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
-      "core_name": "Sony - PlayStation (SwanStation)",
-      "crc32": "00000000|crc",
-      "db_name": "PSX.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Tenchu 2 - Birth of the Stealth Assassins.chd",
-      "label": "Tenchu 2 - Birth of the Stealth Assassins",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
-      "core_name": "Sony - PlayStation (SwanStation)",
-      "crc32": "00000000|crc",
-      "db_name": "PSX.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Tony Hawk's Pro Skater 2.chd",
-      "label": "Tony Hawk's Pro Skater 2",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
-      "core_name": "Sony - PlayStation (SwanStation)",
-      "crc32": "00000000|crc",
-      "db_name": "PSX.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Vagrant Story.chd",
-      "label": "Vagrant Story",
-      "core_path": "DETECT",
-      "core_name": "DETECT",
       "crc32": "00000000|crc",
       "db_name": "PSX.lpl"
     },
