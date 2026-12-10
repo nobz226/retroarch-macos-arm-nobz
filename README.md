@@ -1,6 +1,6 @@
 # RetroArch – MacOS-ARM-Nobz Edition
 
-A ready-to-play RetroArch setup for Apple Silicon Macs (M1/M2/M3/M4): 52 games across 8 systems, with every core, setting, shader, overlay, controller layout, box art and playlist already in place. You bring your own games and BIOS files.
+A ready-to-play RetroArch setup for Apple Silicon Macs (M1/M2/M3/M4): 50 games across 8 systems, with every core, setting, shader, overlay, controller layout, box art and playlist already in place. You bring your own games and BIOS files.
 
 > **BIOS files and saves are not included.** Some systems need BIOS files from your own consoles; [section 5](#5-bios-files) lists each one and exactly where it goes.
 
@@ -77,7 +77,7 @@ The PCEE2 build (PS2) adds the **Metal** renderer used by most PS2 games, and sm
 
 ## 2. Games
 
-### PlayStation 2 — 13 games
+### PlayStation 2 — 11 games
 
 Core: **Sony - PlayStation 2 (PCEE2)** · Folder: `roms/PS2/`
 
@@ -86,14 +86,12 @@ Core: **Sony - PlayStation 2 (PCEE2)** · Folder: `roms/PS2/`
 | Ace Combat 04 - Shattered Skies | `Ace Combat 04 - Shattered Skies.iso` |
 | Burnout - Revenge | `Burnout - Revenge.iso` |
 | Burnout 3 - Takedown | `Burnout 3 - Takedown.iso` |
-| Final Fantasy X - International | `Final Fantasy X - International.iso` |
 | Gran Turismo 3 - A-Spec | `Gran Turismo 3 - A-Spec.iso` |
 | Gran Turismo 4 | `Gran Turismo 4.iso` |
-| Kingdom Hearts - Final Mix | `Kingdom Hearts - Final Mix.iso` |
-| Kingdom Hearts II - Final Mix+ | `Kingdom Hearts II - Final Mix+.chd` |
 | Metal Gear Solid 2 - Substance | `Metal Gear Solid 2 - Substance.iso` |
 | Metal Gear Solid 3 - Subsistence | `Metal Gear Solid 3 - Subsistence.m3u` |
 | Midnight Club 3 - DUB Edition Remix | `Midnight Club 3 - DUB Edition Remix.iso` |
+| SSX - On Tour | `SSX - On Tour.iso` |
 | SSX 3 | `SSX 3.iso` |
 | Tekken 5 | `Tekken 5.iso` |
 
