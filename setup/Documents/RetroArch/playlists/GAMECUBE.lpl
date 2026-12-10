@@ -20,6 +20,22 @@
   "scan_db_usage": 4,
   "items": [
     {
+      "path": "/Volumes/ExtHDD2/Games/RetroArch/roms/GAMECUBE/007 - Everything or Nothing.rvz",
+      "label": "007 - Everything or Nothing",
+      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/dolphin_libretro.dylib",
+      "core_name": "Nintendo - GameCube / Wii (Dolphin)",
+      "crc32": "00000000|crc",
+      "db_name": "GAMECUBE.lpl"
+    },
+    {
+      "path": "/Volumes/ExtHDD2/Games/RetroArch/roms/GAMECUBE/007 - Nightfire.rvz",
+      "label": "007 - Nightfire",
+      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/dolphin_libretro.dylib",
+      "core_name": "Nintendo - GameCube / Wii (Dolphin)",
+      "crc32": "00000000|crc",
+      "db_name": "GAMECUBE.lpl"
+    },
+    {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/GAMECUBE/Biohazard/Biohazard.m3u",
       "label": "Biohazard",
       "core_path": "DETECT",

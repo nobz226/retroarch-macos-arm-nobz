@@ -70,16 +70,16 @@
     {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Crash Bandicoot - Warped.chd",
       "label": "Crash Bandicoot - Warped",
-      "core_path": "DETECT",
-      "core_name": "DETECT",
+      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
+      "core_name": "Sony - PlayStation (SwanStation)",
       "crc32": "00000000|crc",
       "db_name": "PSX.lpl"
     },
     {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Crash Bandicoot 2 - Cortex Strikes Back.chd",
       "label": "Crash Bandicoot 2 - Cortex Strikes Back",
-      "core_path": "DETECT",
-      "core_name": "DETECT",
+      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
+      "core_name": "Sony - PlayStation (SwanStation)",
       "crc32": "00000000|crc",
       "db_name": "PSX.lpl"
     },
@@ -270,16 +270,16 @@
     {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Tenchu - Stealth Assassins.chd",
       "label": "Tenchu - Stealth Assassins",
-      "core_path": "DETECT",
-      "core_name": "DETECT",
+      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
+      "core_name": "Sony - PlayStation (SwanStation)",
       "crc32": "00000000|crc",
       "db_name": "PSX.lpl"
     },
     {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Tenchu 2 - Birth of the Stealth Assassins.chd",
       "label": "Tenchu 2 - Birth of the Stealth Assassins",
-      "core_path": "DETECT",
-      "core_name": "DETECT",
+      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
+      "core_name": "Sony - PlayStation (SwanStation)",
       "crc32": "00000000|crc",
       "db_name": "PSX.lpl"
     },

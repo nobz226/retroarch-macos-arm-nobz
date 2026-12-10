@@ -36,10 +36,26 @@
       "db_name": "CPS.lpl"
     },
     {
+      "path": "/Volumes/extSSD/Games/RetroArch/roms/CPS/mshj.7z",
+      "label": "Marvel Super Heroes",
+      "core_path": "DETECT",
+      "core_name": "DETECT",
+      "crc32": "00000000|crc",
+      "db_name": "CPS.lpl"
+    },
+    {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/CPS/mvscj.7z",
       "label": "Marvel vs. Capcom - Clash of Super Heroes",
       "core_path": "@HOME@/Library/Application Support/RetroArch/cores/fbneo_libretro.dylib",
       "core_name": "Arcade (FinalBurn Neo)",
+      "crc32": "00000000|crc",
+      "db_name": "CPS.lpl"
+    },
+    {
+      "path": "/Volumes/extSSD/Games/RetroArch/roms/CPS/sfz3j.7z",
+      "label": "Street Fighter Zero 3",
+      "core_path": "DETECT",
+      "core_name": "DETECT",
       "crc32": "00000000|crc",
       "db_name": "CPS.lpl"
     },

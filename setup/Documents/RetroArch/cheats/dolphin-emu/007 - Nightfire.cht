@@ -1,0 +1,18 @@
+cheats = 4
+
+cheat0_desc = "Infinite Health"
+cheat0_code = "0C1C7D94 00000001+422B4BF0 040C42C8"
+cheat0_enable = false
+
+cheat1_desc = "Infinite Armor"
+cheat1_code = "00B976F8 00000064"
+cheat1_enable = false
+
+cheat2_desc = "Infinite Golden Wolfram PP7"
+cheat2_code = "4C1C7D94 00000001+422B4BF0 00C00007+422B4BF0 00C10100"
+cheat2_enable = false
+
+cheat3_desc = "Infinite Helicopter Rockets and Bullets"
+cheat3_code = "014CDA65 000003E7+014CDE09 000003E7+014CE551 000003E7+014CE1AD 000003E7"
+cheat3_enable = false
+

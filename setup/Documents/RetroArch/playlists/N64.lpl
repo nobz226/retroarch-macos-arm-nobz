@@ -20,8 +20,40 @@
   "scan_db_usage": 4,
   "items": [
     {
+      "path": "/Volumes/extSSD/Games/RetroArch/roms/N64/007 - Golden Eye.z64",
+      "label": "007 - Golden Eye",
+      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/parallel_n64_libretro.dylib",
+      "core_name": "Nintendo - Nintendo 64 (ParaLLEl N64)",
+      "crc32": "00000000|crc",
+      "db_name": "N64.lpl"
+    },
+    {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/N64/Conker's Bad Fur Day.z64",
       "label": "Conker's Bad Fur Day",
+      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/parallel_n64_libretro.dylib",
+      "core_name": "Nintendo - Nintendo 64 (ParaLLEl N64)",
+      "crc32": "00000000|crc",
+      "db_name": "N64.lpl"
+    },
+    {
+      "path": "/Volumes/extSSD/Games/RetroArch/roms/N64/Perfect Dark.z64",
+      "label": "Perfect Dark",
+      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/parallel_n64_libretro.dylib",
+      "core_name": "Nintendo - Nintendo 64 (ParaLLEl N64)",
+      "crc32": "00000000|crc",
+      "db_name": "N64.lpl"
+    },
+    {
+      "path": "/Volumes/extSSD/Games/RetroArch/roms/N64/Star Fox 64.z64",
+      "label": "Star Fox 64",
+      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/parallel_n64_libretro.dylib",
+      "core_name": "Nintendo - Nintendo 64 (ParaLLEl N64)",
+      "crc32": "00000000|crc",
+      "db_name": "N64.lpl"
+    },
+    {
+      "path": "/Volumes/extSSD/Games/RetroArch/roms/N64/Star Wars - Rogue Squadron.z64",
+      "label": "Star Wars - Rogue Squadron",
       "core_path": "@HOME@/Library/Application Support/RetroArch/cores/parallel_n64_libretro.dylib",
       "core_name": "Nintendo - Nintendo 64 (ParaLLEl N64)",
       "crc32": "00000000|crc",

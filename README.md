@@ -1,6 +1,6 @@
 # RetroArch – MacOS-ARM-Nobz Edition
 
-A ready-to-play RetroArch setup for Apple Silicon Macs (M1/M2/M3/M4): 165 games across 10 systems, with every core, setting, shader, overlay, controller layout, box art and playlist already in place. You bring your own games and BIOS files.
+A ready-to-play RetroArch setup for Apple Silicon Macs (M1/M2/M3/M4): 182 games across 10 systems, with every core, setting, shader, overlay, controller layout, box art and playlist already in place. You bring your own games and BIOS files.
 
 > **BIOS files and saves are not included.** Some systems need BIOS files from your own consoles; [section 5](#5-bios-files) lists each one and exactly where it goes.
 
@@ -79,7 +79,7 @@ The PCEE2 build (PS2) adds the **Metal** renderer used by most PS2 games, and sm
 
 ## 2. Games
 
-### PlayStation 2 — 58 games
+### PlayStation 2 — 60 games
 
 Core: **Sony - PlayStation 2 (PCEE2)** · Folder: `roms/PS2/`
 
@@ -137,6 +137,8 @@ Core: **Sony - PlayStation 2 (PCEE2)** · Folder: `roms/PS2/`
 | Tekken 5 | `Tekken 5.iso` |
 | Tekken Tag Tournament | `Tekken Tag Tournament.chd` |
 | Tenchu 3 | `Tenchu 3.iso` |
+| The Lord of the Rings - The Return of the King | `The Lord of the Rings - The Return of the King.iso` |
+| The Lord of the Rings - The Two Towers | `Lord of the Rings, The - The Two Towers.iso` |
 | The Warriors | `The Warriors.iso` |
 | Tony Hawk's Pro Skater 3 | `Tony Hawk's Pro Skater 3.iso` |
 | Tony Hawk's Underground | `Tony Hawk's Underground.iso` |
@@ -187,12 +189,14 @@ Core: **Sony - PlayStation (SwanStation)** · Folder: `roms/PSX/`
 | Vagrant Story | `Vagrant Story.chd` |
 | WipEout 3 - Special Edition | `WipEout 3 - Special Edition.chd` |
 
-### GameCube — 16 games
+### GameCube — 18 games
 
 Core: **Nintendo - GameCube / Wii (Dolphin)** · Folder: `roms/GAMECUBE/`
 
 | Game | File |
 |---|---|
+| 007 - Everything or Nothing | `007 - Everything or Nothing.rvz` |
+| 007 - Nightfire | `007 - Nightfire.rvz` |
 | Biohazard | `Biohazard/Biohazard.m3u` |
 | Biohazard 4 | `Biohazard 4/Biohazard 4.m3u` |
 | Harvest Moon - Another Wonderful Life | `Harvest Moon - Another Wonderful Life.rvz` |
@@ -229,23 +233,34 @@ Core: **Nintendo - GameCube / Wii (Dolphin)** · Folder: `roms/Wii/`
 | The Legend of Zelda - Skyward Sword | `The Legend of Zelda - Skyward Sword.rvz` |
 | Xenoblade Chronicles | `Xenoblade Chronicles.rvz` |
 
-### Nintendo 64 — 4 games
+### Nintendo 64 — 8 games
 
 Core: **Nintendo - Nintendo 64 (ParaLLEl N64)** · Folder: `roms/N64/`
 
 | Game | File |
 |---|---|
+| 007 - Golden Eye | `007 - Golden Eye.z64` |
 | Conker's Bad Fur Day | `Conker's Bad Fur Day.z64` |
+| Perfect Dark | `Perfect Dark.z64` |
+| Star Fox 64 | `Star Fox 64.z64` |
+| Star Wars - Rogue Squadron | `Star Wars - Rogue Squadron.z64` |
 | Super Mario 64 | `Super Mario 64.z64` |
 | The Legend of Zelda - Majora's Mask | `The Legend of Zelda - Majora's Mask.z64` |
 | The Legend of Zelda - Ocarina of Time | `The Legend of Zelda - Ocarina of Time.z64` |
 
-### Super Nintendo — 6 games
+### Super Nintendo — 13 games
 
 Core: **Nintendo - SNES / SFC (bsnes)** · Folder: `roms/SNES/`
 
 | Game | File |
 |---|---|
+| Chrono Trigger | `Chrono Trigger.sfc` |
+| Donkey Kong Country | `Donkey Kong Country.sfc` |
+| Donkey Kong Country 2 - Diddy's Kong Quest | `Donkey Kong Country 2 - Diddy's Kong Quest.sfc` |
+| Donkey Kong Country 3 - Dixie Kong's Double Trouble! | `Donkey Kong Country 3 - Dixie Kong's Double Trouble!.sfc` |
+| EarthBound | `EarthBound.sfc` |
+| Kirby - Super Star | `Kirby - Super Star.sfc` |
+| Kirby's Dream Land 3 - Special Edition | `Kirby's Dream Land 3 - Special Edition.sfc` |
 | Super Mario All-Stars | `Super Mario All-Stars.sfc` |
 | Super Mario World | `Super Mario World.sfc` |
 | Super Mario World 2 - Yoshi's Island | `Super Mario World 2 - Yoshi's Island.sfc` |
@@ -286,7 +301,7 @@ Add more Genesis / Mega Drive games (`.md`, `.bin`, `.gen`, `.smd`) to the folde
 | Sonic The Hedgehog 3 | `Sonic The Hedgehog 3.md` |
 | Streets of Rage 2 | `Streets of Rage 2.md` |
 
-### Capcom arcade (CPS) — 8 games
+### Capcom arcade (CPS) — 10 games
 
 Core: **Arcade (FinalBurn Neo)** · Folder: `roms/CPS/`
 
@@ -294,9 +309,11 @@ Core: **Arcade (FinalBurn Neo)** · Folder: `roms/CPS/`
 |---|---|
 | Alien vs. Predator | `avspj.7z` |
 | Final Fight | `ffightj.7z` |
+| Marvel Super Heroes | `mshj.7z` |
 | Marvel vs. Capcom - Clash of Super Heroes | `mvscj.7z` |
 | Street Fighter III 3rd Strike - Fight for the Future | `sfiii3n.zip` |
 | Street Fighter Zero 2 - Alpha | `sfz2alj.7z` |
+| Street Fighter Zero 3 | `sfz3j.7z` |
 | Super Street Fighter II X - Grand Master Challenge | `ssf2xj.7z` |
 | The Punisher | `punisherj.7z` |
 | Vampire Savior - The Lord of Vampire | `vsavj.7z` |
