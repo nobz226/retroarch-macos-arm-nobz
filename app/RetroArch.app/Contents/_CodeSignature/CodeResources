@@ -421,24 +421,6 @@
 			<key>requirement</key>
 			<string>identifier "com.moltenvk.framework" and certificate leaf = H"c1c41299d57b175050c4f6971b67656e4873be8c"</string>
 		</dict>
-		<key>Frameworks/libEGL.dylib</key>
-		<dict>
-			<key>cdhash</key>
-			<data>
-			lt2aCOiRNB3z3jse/hDbo+1g3XQ=
-			</data>
-			<key>requirement</key>
-			<string>identifier libEGL and certificate leaf = H"c1c41299d57b175050c4f6971b67656e4873be8c"</string>
-		</dict>
-		<key>Frameworks/libGLESv2.dylib</key>
-		<dict>
-			<key>cdhash</key>
-			<data>
-			uHTzqBIvg5jXEZg3kpAfwpU2Jm8=
-			</data>
-			<key>requirement</key>
-			<string>identifier libGLESv2 and certificate leaf = H"c1c41299d57b175050c4f6971b67656e4873be8c"</string>
-		</dict>
 		<key>Frameworks/libswiftAVFoundation.dylib</key>
 		<dict>
 			<key>cdhash</key>

@@ -1,6 +1,6 @@
 # RetroArch – MacOS-ARM-Nobz Edition
 
-A ready-to-play RetroArch setup for Apple Silicon Macs (M1/M2/M3/M4): 60 games across 10 systems, with every core, setting, shader, overlay, controller layout, box art and playlist already in place. You bring your own games and BIOS files.
+A ready-to-play RetroArch setup for Apple Silicon Macs (M1/M2/M3/M4): 52 games across 8 systems, with every core, setting, shader, overlay, controller layout, box art and playlist already in place. You bring your own games and BIOS files.
 
 > **BIOS files and saves are not included.** Some systems need BIOS files from your own consoles; [section 5](#5-bios-files) lists each one and exactly where it goes.
 
@@ -47,10 +47,8 @@ A ready-to-play RetroArch setup for Apple Silicon Macs (M1/M2/M3/M4): 60 games a
 | PlayStation 2 | PCEE2 (custom build, from `nobz226/pcee2-libretro`) |
 | GameCube and Wii | Dolphin (custom build, from `nobz226/dolphin`) |
 | PlayStation | SwanStation |
-| Nintendo 64 | ParaLLEl N64 |
 | Super Nintendo | bsnes |
 | Dreamcast | Flycast (custom build, from `nobz226/flycast`) |
-| Sega Genesis / Mega Drive | Genesis Plus GX |
 | Capcom arcade and Neo Geo | FinalBurn Neo |
 
 The RetroArch app itself is a custom build from `nobz226/RetroArch`. On top of standard RetroArch it adds:
@@ -142,17 +140,6 @@ Core: **Nintendo - GameCube / Wii (Dolphin)** · Folder: `roms/Wii/`
 | Super Mario Galaxy | `Super Mario Galaxy.rvz` |
 | Super Mario Galaxy 2 | `Super Mario Galaxy 2.rvz` |
 
-### Nintendo 64 — 4 games
-
-Core: **Nintendo - Nintendo 64 (ParaLLEl N64)** · Folder: `roms/N64/`
-
-| Game | File |
-|---|---|
-| Conker's Bad Fur Day | `Conker's Bad Fur Day.z64` |
-| Super Mario 64 | `Super Mario 64.z64` |
-| The Legend of Zelda - Majora's Mask | `The Legend of Zelda - Majora's Mask.z64` |
-| The Legend of Zelda - Ocarina of Time | `The Legend of Zelda - Ocarina of Time.z64` |
-
 ### Super Nintendo — 3 games
 
 Core: **Nintendo - SNES / SFC (bsnes)** · Folder: `roms/SNES/`
@@ -172,19 +159,6 @@ Core: **Sega - Dreamcast/Naomi (Flycast)** · Folder: `roms/DREAMCAST/`
 | Capcom vs. SNK 2 - Millionaire Fighting 2001 | `Capcom vs. SNK 2 - Millionaire Fighting 2001.chd` |
 | Marvel vs. Capcom 2 - New Age of Heroes | `Marvel vs. Capcom 2 - New Age of Heroes.chd` |
 | SoulCalibur | `SoulCalibur.chd` |
-
-### Sega Genesis / Mega Drive — 4 games
-
-Core: **Sega - MS/GG/MD/CD (Genesis Plus GX)** · Folder: `roms/GENESIS/`
-
-Add more Genesis / Mega Drive games (`.md`, `.bin`, `.gen`, `.smd`) to the folder, then **Settings → Playlists → Manage Playlists → GENESIS → Refresh Playlist**. The same core also plays Master System, Game Gear and Sega CD games.
-
-| Game | File |
-|---|---|
-| Sonic & Knuckles | `Sonic & Knuckles.md` |
-| Sonic The Hedgehog | `Sonic The Hedgehog.md` |
-| Sonic The Hedgehog 2 | `Sonic The Hedgehog 2.md` |
-| Sonic The Hedgehog 3 | `Sonic The Hedgehog 3.md` |
 
 ### Capcom arcade (CPS) — 3 games
 
@@ -253,7 +227,7 @@ The playlists expect your games on an external drive in this layout:
 
 ```
 <your drive>/Games/RetroArch/roms/
-    CPS/  DREAMCAST/  GAMECUBE/  N64/  NEOGEO/  PS2/  PSX/  SNES/  Wii/
+    CPS/  DREAMCAST/  GAMECUBE/  NEOGEO/  PS2/  PSX/  SNES/  Wii/
 ```
 
 - The **custom RetroArch app** finds `Games/RetroArch/roms` on any connected drive, whatever the drive is called. The **official app** needs the drive to be named **extSSD**.
@@ -321,7 +295,7 @@ All paths are inside `~/Documents/RetroArch/system/`.
 | GameCube | `IPL.bin` (Europe) | `system/dolphin-emu/Sys/GC/EUR/` | optional | `85e7f7fdeff9fa6ecb52aa0a38cd2eb4` |
 | GameCube | `IPL.bin` (Japan) | `system/dolphin-emu/Sys/GC/JAP/` | optional | `00cff6ae2938bb37ef355385add3dc16` |
 
-- **No BIOS needed** for Nintendo 64, Super Nintendo, Wii and the Capcom arcade games.
+- **No BIOS needed** for Super Nintendo, Wii and the Capcom arcade games.
 - **Check a file** by opening Terminal and running `md5 ` (with a space), then dragging the file into the window. The result should match the table.
 - **PS2:** the `.nvm` and `.mec` files next to each PS2 BIOS hold its system settings (language, time zone). They aren't included: the PS2 makes new ones and asks you to set the language once.
 - **PS2 clock:** the PS2's internal clock is set to one year ahead of when this setup was made, in `system/pcsx2/inis/PCSX2.ini`. Delete that file to go back to your Mac's own clock.
@@ -418,13 +392,12 @@ To change what RetroArch thinks your controller's buttons are (for example, an u
 | PS2 (all games) | Xbox, Switch Pro, any controller |
 | PlayStation (all games) | Switch Pro, any controller |
 | Super Nintendo (all games) | Switch Pro, any controller |
-| Nintendo 64 (all games) | any controller |
 | GameCube (all games) | Switch Pro, any controller |
 | Wii (all games) | any controller |
-| Super Mario Sunshine, Twilight Princess, Donkey Kong Country Returns, Smash Bros. Brawl | Switch Pro, any controller (per game) |
+| Super Mario Sunshine, Twilight Princess, Donkey Kong Country Returns | Switch Pro, any controller (per game) |
 | Super Mario Galaxy | Switch Pro, Xbox, any controller (per game) |
-| Super Mario Galaxy 2, New Super Mario Bros. Wii, Xenoblade Chronicles | any controller (per game) |
-| Metroid Prime 3, Skyward Sword, Mario Strikers Charged, Mario Kart Wii, Biohazard (GameCube) and both Biohazard Chronicles | Nintendo and Xbox layouts (per game) |
+| Super Mario Galaxy 2, New Super Mario Bros. Wii | any controller (per game) |
+| Metroid Prime 3 | Nintendo and Xbox layouts (per game) |
 
 ### Wii games
 
