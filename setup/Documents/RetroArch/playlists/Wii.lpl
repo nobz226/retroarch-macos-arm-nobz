@@ -20,40 +20,8 @@
   "scan_db_usage": 4,
   "items": [
     {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/Wii/Biohazard - The Darkside Chronicles.rvz",
-      "label": "Biohazard - The Darkside Chronicles",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/dolphin_libretro.dylib",
-      "core_name": "Nintendo - GameCube / Wii (Dolphin)",
-      "crc32": "00000000|crc",
-      "db_name": "Wii.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/Wii/Biohazard - The Umbrella Chronicles.rvz",
-      "label": "Biohazard - The Umbrella Chronicles",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/dolphin_libretro.dylib",
-      "core_name": "Nintendo - GameCube / Wii (Dolphin)",
-      "crc32": "00000000|crc",
-      "db_name": "Wii.lpl"
-    },
-    {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/Wii/Donkey Kong Country Returns.rvz",
       "label": "Donkey Kong Country Returns",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/dolphin_libretro.dylib",
-      "core_name": "Nintendo - GameCube / Wii (Dolphin)",
-      "crc32": "00000000|crc",
-      "db_name": "Wii.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/Wii/Mario Kart Wii.rvz",
-      "label": "Mario Kart Wii",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/dolphin_libretro.dylib",
-      "core_name": "Nintendo - GameCube / Wii (Dolphin)",
-      "crc32": "00000000|crc",
-      "db_name": "Wii.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/Wii/Mario Strikers - Charged.rvz",
-      "label": "Mario Strikers - Charged",
       "core_path": "@HOME@/Library/Application Support/RetroArch/cores/dolphin_libretro.dylib",
       "core_name": "Nintendo - GameCube / Wii (Dolphin)",
       "crc32": "00000000|crc",
@@ -86,30 +54,6 @@
     {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/Wii/Super Mario Galaxy 2.rvz",
       "label": "Super Mario Galaxy 2",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/dolphin_libretro.dylib",
-      "core_name": "Nintendo - GameCube / Wii (Dolphin)",
-      "crc32": "00000000|crc",
-      "db_name": "Wii.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/Wii/Super Smash Bros. Brawl.rvz",
-      "label": "Super Smash Bros. Brawl",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/dolphin_libretro.dylib",
-      "core_name": "Nintendo - GameCube / Wii (Dolphin)",
-      "crc32": "00000000|crc",
-      "db_name": "Wii.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/Wii/The Legend of Zelda - Skyward Sword.rvz",
-      "label": "The Legend of Zelda - Skyward Sword",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/dolphin_libretro.dylib",
-      "core_name": "Nintendo - GameCube / Wii (Dolphin)",
-      "crc32": "00000000|crc",
-      "db_name": "Wii.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/Wii/Xenoblade Chronicles.rvz",
-      "label": "Xenoblade Chronicles",
       "core_path": "@HOME@/Library/Application Support/RetroArch/cores/dolphin_libretro.dylib",
       "core_name": "Nintendo - GameCube / Wii (Dolphin)",
       "crc32": "00000000|crc",

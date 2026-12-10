@@ -20,42 +20,10 @@
   "scan_db_usage": 4,
   "items": [
     {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/CPS/avspj.7z",
-      "label": "Alien vs. Predator",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/fbneo_libretro.dylib",
-      "core_name": "Arcade (FinalBurn Neo)",
-      "crc32": "00000000|crc",
-      "db_name": "CPS.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/CPS/ffightj.7z",
-      "label": "Final Fight",
-      "core_path": "DETECT",
-      "core_name": "DETECT",
-      "crc32": "00000000|crc",
-      "db_name": "CPS.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/CPS/mshj.7z",
-      "label": "Marvel Super Heroes",
-      "core_path": "DETECT",
-      "core_name": "DETECT",
-      "crc32": "00000000|crc",
-      "db_name": "CPS.lpl"
-    },
-    {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/CPS/mvscj.7z",
       "label": "Marvel vs. Capcom - Clash of Super Heroes",
       "core_path": "@HOME@/Library/Application Support/RetroArch/cores/fbneo_libretro.dylib",
       "core_name": "Arcade (FinalBurn Neo)",
-      "crc32": "00000000|crc",
-      "db_name": "CPS.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/CPS/sfz3j.7z",
-      "label": "Street Fighter Zero 3",
-      "core_path": "DETECT",
-      "core_name": "DETECT",
       "crc32": "00000000|crc",
       "db_name": "CPS.lpl"
     },
@@ -72,30 +40,6 @@
       "label": "Street Fighter Zero 2 - Alpha",
       "core_path": "@HOME@/Library/Application Support/RetroArch/cores/fbneo_libretro.dylib",
       "core_name": "Arcade (FinalBurn Neo)",
-      "crc32": "00000000|crc",
-      "db_name": "CPS.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/CPS/ssf2xj.7z",
-      "label": "Super Street Fighter II X - Grand Master Challenge",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/fbneo_libretro.dylib",
-      "core_name": "Arcade (FinalBurn Neo)",
-      "crc32": "00000000|crc",
-      "db_name": "CPS.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/CPS/punisherj.7z",
-      "label": "The Punisher",
-      "core_path": "DETECT",
-      "core_name": "DETECT",
-      "crc32": "00000000|crc",
-      "db_name": "CPS.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/CPS/vsavj.7z",
-      "label": "Vampire Savior - The Lord of Vampire",
-      "core_path": "DETECT",
-      "core_name": "DETECT",
       "crc32": "00000000|crc",
       "db_name": "CPS.lpl"
     }

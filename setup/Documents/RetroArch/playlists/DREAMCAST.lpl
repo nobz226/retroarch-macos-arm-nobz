@@ -20,14 +20,6 @@
   "scan_db_usage": 4,
   "items": [
     {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/DREAMCAST/Capcom vs. SNK - Millennium Fight 2000 Pro.chd",
-      "label": "Capcom vs. SNK - Millennium Fight 2000 Pro",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/flycast_libretro.dylib",
-      "core_name": "Sega - Dreamcast/Naomi (Flycast)",
-      "crc32": "00000000|crc",
-      "db_name": "DREAMCAST.lpl"
-    },
-    {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/DREAMCAST/Capcom vs. SNK 2 - Millionaire Fighting 2001.chd",
       "label": "Capcom vs. SNK 2 - Millionaire Fighting 2001",
       "core_path": "@HOME@/Library/Application Support/RetroArch/cores/flycast_libretro.dylib",
@@ -36,56 +28,8 @@
       "db_name": "DREAMCAST.lpl"
     },
     {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/DREAMCAST/Crazy Taxi.chd",
-      "label": "Crazy Taxi",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/flycast_libretro.dylib",
-      "core_name": "Sega - Dreamcast/Naomi (Flycast)",
-      "crc32": "00000000|crc",
-      "db_name": "DREAMCAST.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/DREAMCAST/Jet Grind Radio.chd",
-      "label": "Jet Grind Radio",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/flycast_libretro.dylib",
-      "core_name": "Sega - Dreamcast/Naomi (Flycast)",
-      "crc32": "00000000|crc",
-      "db_name": "DREAMCAST.lpl"
-    },
-    {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/DREAMCAST/Marvel vs. Capcom 2 - New Age of Heroes.chd",
       "label": "Marvel vs. Capcom 2 - New Age of Heroes",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/flycast_libretro.dylib",
-      "core_name": "Sega - Dreamcast/Naomi (Flycast)",
-      "crc32": "00000000|crc",
-      "db_name": "DREAMCAST.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/DREAMCAST/Power Stone 2.chd",
-      "label": "Power Stone 2",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/flycast_libretro.dylib",
-      "core_name": "Sega - Dreamcast/Naomi (Flycast)",
-      "crc32": "00000000|crc",
-      "db_name": "DREAMCAST.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/DREAMCAST/Rayman 2 - The Great Escape.chd",
-      "label": "Rayman 2 - The Great Escape",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/flycast_libretro.dylib",
-      "core_name": "Sega - Dreamcast/Naomi (Flycast)",
-      "crc32": "00000000|crc",
-      "db_name": "DREAMCAST.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/DREAMCAST/Sonic Adventure.chd",
-      "label": "Sonic Adventure",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/flycast_libretro.dylib",
-      "core_name": "Sega - Dreamcast/Naomi (Flycast)",
-      "crc32": "00000000|crc",
-      "db_name": "DREAMCAST.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/DREAMCAST/Sonic Adventure 2.chd",
-      "label": "Sonic Adventure 2",
       "core_path": "@HOME@/Library/Application Support/RetroArch/cores/flycast_libretro.dylib",
       "core_name": "Sega - Dreamcast/Naomi (Flycast)",
       "crc32": "00000000|crc",

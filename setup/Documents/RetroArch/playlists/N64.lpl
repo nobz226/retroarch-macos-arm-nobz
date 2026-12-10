@@ -28,14 +28,6 @@
       "db_name": "N64.lpl"
     },
     {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/N64/Perfect Dark.z64",
-      "label": "Perfect Dark",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/parallel_n64_libretro.dylib",
-      "core_name": "Nintendo - Nintendo 64 (ParaLLEl N64)",
-      "crc32": "00000000|crc",
-      "db_name": "N64.lpl"
-    },
-    {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/N64/Super Mario 64.z64",
       "label": "Super Mario 64",
       "core_path": "@HOME@/Library/Application Support/RetroArch/cores/parallel_n64_libretro.dylib",

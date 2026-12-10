@@ -28,22 +28,6 @@
       "db_name": "PS2.lpl"
     },
     {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Ace Combat 5 - The Unsung War.iso",
-      "label": "Ace Combat 5 - The Unsung War",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Bully.iso",
-      "label": "Bully",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Burnout - Revenge.iso",
       "label": "Burnout - Revenge",
       "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
@@ -60,48 +44,8 @@
       "db_name": "PS2.lpl"
     },
     {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Def Jam - Fight for NY.iso",
-      "label": "Def Jam - Fight for NY",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Devil May Cry 3 - Dante's Awakening - Special Edition.iso",
-      "label": "Devil May Cry 3 - Dante's Awakening - Special Edition",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Final Fantasy X - International.iso",
       "label": "Final Fantasy X - International",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Final Fantasy XII - International.chd",
-      "label": "Final Fantasy XII - International",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/God of War.iso",
-      "label": "God of War",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/God of War II.iso",
-      "label": "God of War II",
       "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
       "core_name": "Sony - PlayStation 2 (PCEE2)",
       "crc32": "00000000|crc",
@@ -124,54 +68,6 @@
       "db_name": "PS2.lpl"
     },
     {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Grand Theft Auto - San Andreas.iso",
-      "label": "Grand Theft Auto - San Andreas",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Grand Theft Auto - Vice City.iso",
-      "label": "Grand Theft Auto - Vice City",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Grand Theft Auto III.iso",
-      "label": "Grand Theft Auto III",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Jak 3.iso",
-      "label": "Jak 3",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Jak and Daxter - The Precursor Legacy.iso",
-      "label": "Jak and Daxter - The Precursor Legacy",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Jak II.iso",
-      "label": "Jak II",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Kingdom Hearts - Final Mix.iso",
       "label": "Kingdom Hearts - Final Mix",
       "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
@@ -182,14 +78,6 @@
     {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Kingdom Hearts II - Final Mix+.chd",
       "label": "Kingdom Hearts II - Final Mix+",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Medal of Honor - Frontline.iso",
-      "label": "Medal of Honor - Frontline",
       "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
       "core_name": "Sony - PlayStation 2 (PCEE2)",
       "crc32": "00000000|crc",
@@ -220,102 +108,6 @@
       "db_name": "PS2.lpl"
     },
     {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Onimusha - Dawn of Dreams.m3u",
-      "label": "Onimusha - Dawn of Dreams",
-      "core_path": "DETECT",
-      "core_name": "DETECT",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Ookami.iso",
-      "label": "Ookami",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Ratchet and Clank.iso",
-      "label": "Ratchet and Clank",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Ratchet and Clank - Going Commando.iso",
-      "label": "Ratchet and Clank - Going Commando",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Ratchet and Clank - Up Your Arsenal.iso",
-      "label": "Ratchet and Clank - Up Your Arsenal",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Shadow of the Colossus.iso",
-      "label": "Shadow of the Colossus",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Silent Hill 2 - Director's Cut.iso",
-      "label": "Silent Hill 2 - Director's Cut",
-      "core_path": "DETECT",
-      "core_name": "DETECT",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Silent Hill 3.iso",
-      "label": "Silent Hill 3",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Sly 2 - Band of Thieves.iso",
-      "label": "Sly 2 - Band of Thieves",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Sly 3 - Honor Among Thieves.iso",
-      "label": "Sly 3 - Honor Among Thieves",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Sly Cooper and The Thievius Racoonus.iso",
-      "label": "Sly Cooper and The Thievius Racoonus",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/SSX - On Tour.iso",
-      "label": "SSX - On Tour",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/SSX 3.iso",
       "label": "SSX 3",
       "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
@@ -326,62 +118,6 @@
     {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Tekken 5.iso",
       "label": "Tekken 5",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Tenchu 3.iso",
-      "label": "Tenchu 3",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/The Warriors.iso",
-      "label": "The Warriors",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Tony Hawk's Pro Skater 3.iso",
-      "label": "Tony Hawk's Pro Skater 3",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Tony Hawk's Underground.iso",
-      "label": "Tony Hawk's Underground",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Twisted Metal - Black.iso",
-      "label": "Twisted Metal - Black",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Zone of the Enders - The 2nd Runner - Special Edition.iso",
-      "label": "Zone of the Enders - The 2nd Runner - Special Edition",
-      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
-      "core_name": "Sony - PlayStation 2 (PCEE2)",
-      "crc32": "00000000|crc",
-      "db_name": "PS2.lpl"
-    },
-    {
-      "path": "/Volumes/extSSD/Games/RetroArch/roms/PS2/Zone of the Enders - Z.O.E.iso",
-      "label": "Zone of the Enders - Z.O.E",
       "core_path": "@HOME@/Library/Application Support/RetroArch/cores/pcee2_libretro.dylib",
       "core_name": "Sony - PlayStation 2 (PCEE2)",
       "crc32": "00000000|crc",
