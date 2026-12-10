@@ -5,7 +5,7 @@ supported_extensions = "n64|v64|z64|bin|u1|ndd"
 corename = "ParaLLEl N64"
 license = "GPLv2"
 permissions = "dynarec_optional"
-display_version = "2.0-rc2 nobz (738d6b5) angle"
+display_version = "2.0-rc2 nobz (c3914ca) angle"
 categories = "Emulator"
 
 # Hardware Information

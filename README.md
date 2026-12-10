@@ -1,6 +1,6 @@
 # RetroArch – MacOS-ARM-Nobz Edition
 
-A ready-to-play RetroArch setup for Apple Silicon Macs (M1/M2/M3/M4): 182 games across 10 systems, with every core, setting, shader, overlay, controller layout, box art and playlist already in place. You bring your own games and BIOS files.
+A ready-to-play RetroArch setup for Apple Silicon Macs (M1/M2/M3/M4): 185 games across 10 systems, with every core, setting, shader, overlay, controller layout, box art and playlist already in place. You bring your own games and BIOS files.
 
 > **BIOS files and saves are not included.** Some systems need BIOS files from your own consoles; [section 5](#5-bios-files) lists each one and exactly where it goes.
 
@@ -146,7 +146,7 @@ Core: **Sony - PlayStation 2 (PCEE2)** · Folder: `roms/PS2/`
 | Zone of the Enders - The 2nd Runner - Special Edition | `Zone of the Enders - The 2nd Runner - Special Edition.iso` |
 | Zone of the Enders - Z.O.E | `Zone of the Enders - Z.O.E.iso` |
 
-### PlayStation — 36 games
+### PlayStation — 37 games
 
 Core: **Sony - PlayStation (SwanStation)** · Folder: `roms/PSX/`
 
@@ -175,6 +175,7 @@ Core: **Sony - PlayStation (SwanStation)** · Folder: `roms/PSX/`
 | Metal Gear Solid - Integral | `Metal Gear Solid - Integral/Metal Gear Solid - Integral.m3u` |
 | PaRappa the Rapper | `PaRappa the Rapper.chd` |
 | R4 - Ridge Racer Type 4 | `R4 - Ridge Racer Type 4.chd` |
+| Rayman | `Rayman.chd` |
 | Spider-Man | `Spider-Man.chd` |
 | Spyro - Year of the Dragon | `Spyro - Year of the Dragon.chd` |
 | Spyro 2 - Riptos Rage | `Spyro 2 - Riptos Rage.chd` |
@@ -189,7 +190,7 @@ Core: **Sony - PlayStation (SwanStation)** · Folder: `roms/PSX/`
 | Vagrant Story | `Vagrant Story.chd` |
 | WipEout 3 - Special Edition | `WipEout 3 - Special Edition.chd` |
 
-### GameCube — 18 games
+### GameCube — 20 games
 
 Core: **Nintendo - GameCube / Wii (Dolphin)** · Folder: `roms/GAMECUBE/`
 
@@ -197,6 +198,7 @@ Core: **Nintendo - GameCube / Wii (Dolphin)** · Folder: `roms/GAMECUBE/`
 |---|---|
 | 007 - Everything or Nothing | `007 - Everything or Nothing.rvz` |
 | 007 - Nightfire | `007 - Nightfire.rvz` |
+| Beyond Good & Evil | `Beyond Good & Evil.rvz` |
 | Biohazard | `Biohazard/Biohazard.m3u` |
 | Biohazard 4 | `Biohazard 4/Biohazard 4.m3u` |
 | Harvest Moon - Another Wonderful Life | `Harvest Moon - Another Wonderful Life.rvz` |
@@ -206,6 +208,7 @@ Core: **Nintendo - GameCube / Wii (Dolphin)** · Folder: `roms/GAMECUBE/`
 | Metroid Prime | `Metroid Prime.rvz` |
 | Metroid Prime 2 - Echoes | `Metroid Prime 2 - Echoes.rvz` |
 | Paper Mario - The Thousand-Year Door | `Paper Mario - The Thousand-Year Door.rvz` |
+| Rayman 3 - Hoodlum Havoc | `Rayman 3 - Hoodlum Havoc.rvz` |
 | Smash Brothers DX | `Smash Brothers DX.rvz` |
 | SoulCalibur II | `Soulcalibur II.rvz` |
 | Star Wars - Rogue Squadron II - Rogue Leader | `Star Wars - Rogue Squadron II - Rogue Leader.rvz` |

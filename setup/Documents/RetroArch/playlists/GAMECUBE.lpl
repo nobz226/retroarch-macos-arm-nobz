@@ -36,6 +36,14 @@
       "db_name": "GAMECUBE.lpl"
     },
     {
+      "path": "/Volumes/ExtHDD2/Games/RetroArch/roms/GAMECUBE/Beyond Good & Evil.rvz",
+      "label": "Beyond Good & Evil",
+      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/dolphin_libretro.dylib",
+      "core_name": "Nintendo - GameCube / Wii (Dolphin)",
+      "crc32": "00000000|crc",
+      "db_name": "GAMECUBE.lpl"
+    },
+    {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/GAMECUBE/Biohazard/Biohazard.m3u",
       "label": "Biohazard",
       "core_path": "DETECT",
@@ -102,6 +110,14 @@
     {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/GAMECUBE/Paper Mario - The Thousand-Year Door.rvz",
       "label": "Paper Mario - The Thousand-Year Door",
+      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/dolphin_libretro.dylib",
+      "core_name": "Nintendo - GameCube / Wii (Dolphin)",
+      "crc32": "00000000|crc",
+      "db_name": "GAMECUBE.lpl"
+    },
+    {
+      "path": "/Volumes/ExtHDD2/Games/RetroArch/roms/GAMECUBE/Rayman 3 - Hoodlum Havoc.rvz",
+      "label": "Rayman 3 - Hoodlum Havoc",
       "core_path": "@HOME@/Library/Application Support/RetroArch/cores/dolphin_libretro.dylib",
       "core_name": "Nintendo - GameCube / Wii (Dolphin)",
       "crc32": "00000000|crc",

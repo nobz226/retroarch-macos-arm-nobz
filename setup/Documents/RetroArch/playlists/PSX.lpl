@@ -204,6 +204,14 @@
       "db_name": "PSX.lpl"
     },
     {
+      "path": "/Volumes/ExtHDD2/Games/RetroArch/roms/PSX/Rayman.chd",
+      "label": "Rayman",
+      "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
+      "core_name": "Sony - PlayStation (SwanStation)",
+      "crc32": "00000000|crc",
+      "db_name": "PSX.lpl"
+    },
+    {
       "path": "/Volumes/extSSD/Games/RetroArch/roms/PSX/Spider-Man.chd",
       "label": "Spider-Man",
       "core_path": "@HOME@/Library/Application Support/RetroArch/cores/swanstation_libretro.dylib",
